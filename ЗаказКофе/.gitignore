@@ -1,0 +1,13 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+## Rider
+.idea/
+
+## OS
+Thumbs.db
+.DS_Store

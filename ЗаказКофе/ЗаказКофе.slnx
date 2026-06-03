@@ -1,9 +1,0 @@
-<Solution>
-  <Folder Name="/Application/" />
-  <Folder Name="/Domain/">
-    <Project Path="Domain/Domain/Domain.csproj" Id="3b52ffe9-64b0-4f54-a86d-cb83b9ca8489" />
-    <Project Path="Domain/ValueObjects/ValueObjects.csproj" Id="36c357b1-7791-4b82-a02e-175c9e30d6a8" />
-  </Folder>
-  <Folder Name="/Infrastructure/" />
-  <Folder Name="/Presentation/" />
-</Solution>
